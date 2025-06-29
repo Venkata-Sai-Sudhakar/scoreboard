@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    font-family: "permanent marker";
+    font-size: medium;
+    background-image: url("basketball-court-with-people-fan-sport-arena-render-3d-illustration (1).jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.st{
+    display: flex;
+    justify-content: space-evenly;
+    color:#2c2c2c;
+
+}
+#Home{
+    width: fit-content;
+    padding: 5px 20px;
+    background-color:#EA7B40;
+    border-radius: 3px;
+}
+#Guest{
+    width: fit-content;
+    padding: 5px 20px;
+    background-color: #EA7B40;
+    border-radius: 3px;
+}
+
+@font-face {
+    font-family: timessquare;
+    src: url("SfDigitalReadoutHeavy-AwVg.ttf");
+}
+#score-1{
+    background-color: #0a0001;
+    font-family:"timessquare";
+    padding: 100px;
+    font-size: 90px;
+    color: white;
+    margin: 40px 0 0 -35px;
+}
+#score-2{
+     background-color: #0a0001;
+    font-family:"timessquare";
+    padding: 100px;
+    font-size: 90px;
+    color: white;
+    margin: 40px 0 0 -35px;
+
+}
+button{
+    padding: 5px 10px;
+    border: 3px solid #EA7B40;
+    font-size: 25px;
+    border-radius: 3px;
+    font-family: "timessquare";
+
+}
+
+.bt{
+    background: none;
+    margin: 20px 0 0 -20px;
+    display:inline-flex;
+    gap: 10px;
+}
+#new{
+    margin-top: 100px;
+    letter-spacing: 3px;
+
+    
+}
